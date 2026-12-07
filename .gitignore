@@ -1,0 +1,10 @@
+# Cloned upstream tools (managed locally via scripts/sync_tools.py)
+/tools/*/
+!/tools/tools.md
+
+# OS / Python / Node artifacts
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+node_modules/

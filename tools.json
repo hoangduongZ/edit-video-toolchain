@@ -1,0 +1,45 @@
+{
+  "tools_dir": "tools",
+  "tools": [
+    {
+      "name": "hyperframes",
+      "repo": "https://github.com/heygen-com/hyperframes.git",
+      "role": "Dựng, preview live (Studio) và render video bằng HTML/CSS/JS + GSAP (ưu tiên chính cho AI agent)."
+    },
+    {
+      "name": "remotion",
+      "repo": "https://github.com/remotion-dev/remotion.git",
+      "role": "Dựng video bằng React/TypeScript (phù hợp dự án phức tạp / batch render)."
+    },
+    {
+      "name": "FFmpeg",
+      "repo": "https://github.com/FFmpeg/FFmpeg.git",
+      "role": "Chuẩn hóa footage HDR->SDR, cắt/ghép, tách/trộn audio và nén video."
+    },
+    {
+      "name": "yt-dlp",
+      "repo": "https://github.com/yt-dlp/yt-dlp.git",
+      "role": "Tải video/audio mẫu từ YouTube, TikTok và các nền tảng khác."
+    },
+    {
+      "name": "whisper",
+      "repo": "https://github.com/openai/whisper.git",
+      "role": "Nhận diện giọng nói (Speech-to-Text), xuất phụ đề .srt / .vtt / .json."
+    },
+    {
+      "name": "vieneu-tts",
+      "repo": "https://github.com/pnnbao97/VieNeu-TTS.git",
+      "role": "TTS tiếng Việt & song ngữ 48 kHz, 25 giọng dựng sẵn, clone giọng tức thì, lồng tiếng theo .srt."
+    },
+    {
+      "name": "piper",
+      "repo": "https://github.com/rhasspy/piper.git",
+      "role": "TTS offline siêu nhẹ (dự phòng / đa ngôn ngữ)."
+    },
+    {
+      "name": "RobustVideoMatting",
+      "repo": "https://github.com/PeterL1n/RobustVideoMatting.git",
+      "role": "Tách nền / xoá phông chủ thể người trong video bằng AI local (run_rvm.py)."
+    }
+  ]
+}
